@@ -25,4 +25,4 @@
  
    Then the TouchOSC interface for the phone must be created on the computer. Opening the application on the computer displays a blank screen similar to that of an iPhone. The appropriate Apple device can be selected and then buttons and other toggles may be added onto the display. 
 
-![text][TouchOSC.png]
+![](images/TouchOSC.png)
