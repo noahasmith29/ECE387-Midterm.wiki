@@ -23,6 +23,9 @@
 
    The Arduino Uno is hooked up to 4 LEDs with 2 digital inputs for 2 LEDs and one digital input for the piezo speaker. Wires and resistors are utilized to appropriately control current to the LEDs. The Arduino then must be hooked up via a USB cable to the computer to allow the computer to send the Arduino code and signals from the iPhone.
  
-   Then the TouchOSC interface for the phone must be created on the computer. Opening the application on the computer displays a blank screen similar to that of an iPhone. The appropriate Apple device can be selected and then buttons and other toggles may be added onto the display. 
+   Then the TouchOSC interface for the phone must be created on the computer. Opening the application on the computer displays a blank screen similar to that of an iPhone. The appropriate Apple device can be selected and then buttons and other toggles may be added onto the display. <br/> <br/>
+<img src = "https://github.com/noahasmith29/ECE387-Midterm/blob/master/images/TouchOSC.png" width = "400" height = "400">
+<br/>
+Initial TouchOSC screen
 
-![TouchOSC](images/TouchOSC.png)
+
