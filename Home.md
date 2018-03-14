@@ -24,8 +24,15 @@
    The Arduino Uno is hooked up to 4 LEDs with 2 digital inputs for 2 LEDs and one digital input for the piezo speaker. Wires and resistors are utilized to appropriately control current to the LEDs. The Arduino then must be hooked up via a USB cable to the computer to allow the computer to send the Arduino code and signals from the iPhone.
  
    Then the TouchOSC interface for the phone must be created on the computer. Opening the application on the computer displays a blank screen similar to that of an iPhone. The appropriate Apple device can be selected and then buttons and other toggles may be added onto the display. <br/> <br/>
-<img src = "https://github.com/noahasmith29/ECE387-Midterm/blob/master/images/TouchOSC.png" width = "400" height = "400">
+<img src = "https://github.com/noahasmith29/ECE387-Midterm/blob/master/images/TouchOSC.png" width = "500" height = "400">
 <br/>
 Initial TouchOSC screen
 
+<br/> <br/>
+<img src = "https://github.com/noahasmith29/ECE387-Midterm/blob/master/images/TouchOSCButtons.png" width = "500" height = "400">
+<br/>
+TouchOSC screen with interface buttons
 
+   The OSC file must then be saved and the sync button must be pressed in order to connect it to the iPhone. On the iPhone end, the OSC app has to be purchased and downloaded and the IP address of the computer must be entered into the OSC app setting as the host IP address. Once this is done the OSC interface on the computer can be downloaded onto the iPhone and the iPhone OSC screen will look like the screen on the computer. 
+
+  The next step is to interpret the data the OSC app receives and translate it into serial messages for the Arduino. This is where the Processing software comes into play. The software has an OSC library that allows it to read incoming OSC messages to the computer. 
